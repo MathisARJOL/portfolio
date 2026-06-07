@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mathis ARJOL — Portfolio</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- CURSOR -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursor-follower"></div>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav-logo">MA</div>
+    <ul class="nav-links">
+      <li><a href="#about" data-text="Profil">Profil</a></li>
+      <li><a href="#experiences" data-text="Expériences">Expériences</a></li>
+      <li><a href="#skills" data-text="Compétences">Compétences</a></li>
+      <li><a href="#formation" data-text="Formation">Formation</a></li>
+      <li><a href="#contact" data-text="Contact">Contact</a></li>
+    </ul>
+    <button class="nav-hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobile-menu">
+    <ul>
+      <li><a href="#about" class="mob-link">Profil</a></li>
+      <li><a href="#experiences" class="mob-link">Expériences</a></li>
+      <li><a href="#skills" class="mob-link">Compétences</a></li>
+      <li><a href="#formation" class="mob-link">Formation</a></li>
+      <li><a href="#contact" class="mob-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="hero-grid"></div>
+      <div class="hero-glow"></div>
+    </div>
+    <div class="hero-content">
+      <h1 class="hero-title reveal">
+        <span class="hero-first">Mathis</span>
+        <span class="hero-last">ARJOL</span>
+      </h1>
+      <div class="hero-cta reveal">
+        <a href="#contact" class="btn-primary">Me contacter</a>
+        <a href="#experiences" class="btn-outline">Voir mon parcours</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="section-label reveal">01 / Profil</div>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <h2 class="section-title">Sérieux, autonome<br/>&amp; curieux.</h2>
+          <p>Actuellement en <strong>Bac Pro Systèmes Numériques</strong>, je prépare un <strong>BTS SIO</strong> en alternance à l'ICFA Campus Saint-François de Montpellier (juillet 2025 – juin 2027).</p>
+          <p>Passionné par les technologies et les innovations numériques, je suis motivé à m'investir dans des projets concrets — maintenance, cybersécurité, support technique — au sein d'une structure stimulante.</p>
+          <div class="about-meta">
+            <div class="meta-item">
+              <span class="meta-value">18 ans</span>
+              <span class="meta-label">Âge</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-value">3j/2j</span>
+              <span class="meta-label">Rythme entreprise/CFA</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-value">6+</span>
+              <span class="meta-label">Stages effectués</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-card reveal">
+          <div class="card-inner">
+            <div class="card-avatar">
+              <div class="avatar-placeholder">MA</div>
+            </div>
+            <div class="card-info">
+              <div class="info-row">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                <a href="mailto:arjolmathis@gmail.com">arjolmathis@gmail.com</a>
+              </div>
+              <div class="info-row">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.41a2 2 0 0 1 1.99-2.18h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.91a16 16 0 0 0 6.6 6.6l.95-.94a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                <a href="tel:0640841739">06.40.84.17.39</a>
+              </div>
+              <div class="info-row">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                <span>34980, Saint-Gély-du-Fesc</span>
+              </div>
+              <div class="info-row">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                <span>Permis B en cours</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCES -->
+  <section class="section experiences" id="experiences">
+    <div class="container">
+      <div class="section-label reveal">02 / Expériences</div>
+      <h2 class="section-title reveal">Parcours<br/>professionnel.</h2>
+      <div class="timeline">
+
+        <div class="timeline-item reveal" data-index="0">
+          <div class="timeline-date">Mai – Juin 2024</div>
+          <div class="timeline-card">
+            <div class="tc-header">
+              <div>
+                <h3>Arcadia Infotech &amp; Sécurité</h3>
+                <span class="tc-location">Saint-Clément-de-Rivière</span>
+              </div>
+              <span class="tc-badge">5 semaines</span>
+            </div>
+            <ul>
+              <li>Découverte des systèmes de sécurité numérique</li>
+              <li>Participation à des opérations de maintenance</li>
+              <li>Accompagnement sur le terrain avec technicien</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal" data-index="1">
+          <div class="timeline-date">Mars 2025</div>
+          <div class="timeline-card">
+            <div class="tc-header">
+              <div>
+                <h3>GGL Territoires</h3>
+                <span class="tc-location">Montpellier — Siège social</span>
+              </div>
+              <span class="tc-badge">3 semaines</span>
+            </div>
+            <ul>
+              <li>Missions administratives et logistiques</li>
+              <li>Observation du service informatique interne</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal" data-index="2">
+          <div class="timeline-date">Novembre 2024</div>
+          <div class="timeline-card">
+            <div class="tc-header">
+              <div>
+                <h3>Declic Partners</h3>
+                <span class="tc-location">Paris</span>
+              </div>
+              <span class="tc-badge">3 semaines</span>
+            </div>
+            <ul>
+              <li>Intégration dans une équipe digitale</li>
+              <li>Suivi de projets informatiques</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal" data-index="3">
+          <div class="timeline-date">Jan. – Fév. 2024</div>
+          <div class="timeline-card">
+            <div class="tc-header">
+              <div>
+                <h3>Moshi Moshi Téléphonie</h3>
+                <span class="tc-location">Le Crès</span>
+              </div>
+              <span class="tc-badge">3 semaines</span>
+            </div>
+            <ul>
+              <li>Assistance technique en boutique</li>
+              <li>Réception et diagnostic d'appareils clients</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal" data-index="4">
+          <div class="timeline-date">Mai – Juin 2023</div>
+          <div class="timeline-card">
+            <div class="tc-header">
+              <div>
+                <h3>Moshi Moshi Téléphonie</h3>
+                <span class="tc-location">Montpellier</span>
+              </div>
+              <span class="tc-badge">3 semaines</span>
+            </div>
+            <ul>
+              <li>Accueil et conseil clients</li>
+              <li>Petites réparations et suivi du matériel</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal" data-index="5">
+          <div class="timeline-date">Nov. – Déc. 2022</div>
+          <div class="timeline-card">
+            <div class="tc-header">
+              <div>
+                <h3>Fnac-Darty (réparation à domicile)</h3>
+                <span class="tc-location">Mauguio</span>
+              </div>
+              <span class="tc-badge">3 semaines</span>
+            </div>
+            <ul>
+              <li>Accompagnement de techniciens</li>
+              <li>Observation des processus de réparation</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section skills" id="skills">
+    <div class="container">
+      <div class="section-label reveal">03 / Compétences</div>
+      <h2 class="section-title reveal">Ce que<br/>je maîtrise.</h2>
+
+      <div class="skills-grid">
+
+        <div class="skill-block reveal">
+          <div class="sb-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+          </div>
+          <h3>Informatique</h3>
+          <ul>
+            <li>Maintenance systèmes numériques</li>
+            <li>Initiation à la cybersécurité</li>
+            <li>Suivi de tickets techniques</li>
+            <li>Logiciels de diagnostic</li>
+            <li>Réseaux informatiques (bases)</li>
+            <li>Support niveau 1</li>
+          </ul>
+        </div>
+
+        <div class="skill-block reveal">
+          <div class="sb-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="8" r="4"/><path d="M6 20v-2a6 6 0 0 1 12 0v2"/></svg>
+          </div>
+          <h3>Savoir-être</h3>
+          <ul>
+            <li>Autonomie</li>
+            <li>Gestion du stress</li>
+            <li>Adaptabilité</li>
+            <li>Rigueur</li>
+            <li>Esprit d'équipe</li>
+          </ul>
+        </div>
+
+        <div class="skill-block reveal">
+          <div class="sb-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+          </div>
+          <h3>Savoir-faire</h3>
+          <ul>
+            <li>Prendre des initiatives</li>
+            <li>Suivre des consignes avec rigueur</li>
+            <li>Communiquer avec différents interlocuteurs</li>
+            <li>Respecter les procédures techniques</li>
+            <li>Travailler en équipe sur le terrain</li>
+          </ul>
+        </div>
+
+        <div class="skill-block reveal">
+          <div class="sb-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <h3>Centres d'intérêt</h3>
+          <ul>
+            <li>Technologies &amp; innovations numériques</li>
+            <li>Jeux vidéo &amp; hardware</li>
+            <li>Sport</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FORMATION -->
+  <section class="section formation" id="formation">
+    <div class="container">
+      <div class="section-label reveal">04 / Formation</div>
+      <h2 class="section-title reveal">Mon<br/>parcours académique.</h2>
+
+      <div class="formation-grid">
+
+        <div class="formation-card reveal active">
+          <div class="fc-year">2025 – 2027</div>
+          <div class="fc-badge">En cours</div>
+          <h3>BTS SIO</h3>
+          <p>Préparation en alternance à l'ICFA Campus Saint-François, Montpellier</p>
+          <div class="fc-detail">Services Informatiques aux Organisations</div>
+        </div>
+
+        <div class="formation-card reveal">
+          <div class="fc-year">2022 – 2025</div>
+          <div class="fc-badge obtained">Obtenu</div>
+          <h3>Baccalauréat Professionnel</h3>
+          <p>Systèmes Numériques — Lycée Pierre Rouge, Montferrier-sur-Lez</p>
+          <div class="fc-detail">Option systèmes numériques et sécurité</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="section-label reveal">05 / Contact</div>
+      <h2 class="section-title reveal">Travaillons<br/>ensemble.</h2>
+
+      <div class="contact-grid">
+        <div class="contact-text reveal">
+          <p>Je suis disponible dès maintenant pour échanger avec vous au sujet d'un contrat d'alternance en BTS SIO.</p>
+          <p>Rythme : <strong>3 jours en entreprise / 2 jours au CFA</strong> (lundi et mardi).</p>
+
+          <div class="contact-links">
+            <a href="mailto:arjolmathis@gmail.com" class="contact-link">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              arjolmathis@gmail.com
+            </a>
+            <a href="tel:0640841739" class="contact-link">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.41a2 2 0 0 1 1.99-2.18h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.91a16 16 0 0 0 6.6 6.6l.95-.94a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              06.40.84.17.39
+            </a>
+          </div>
+
+
+        </div>
+
+        <div class="contact-form-wrap reveal">
+          <form class="contact-form" id="contact-form" onsubmit="handleSubmit(event)">
+            <div class="form-group">
+              <label for="name">Votre nom</label>
+              <input type="text" id="name" name="name" placeholder="Entreprise / Recruteur" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="contact@entreprise.fr" required />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Votre proposition d'alternance..." required></textarea>
+            </div>
+            <button type="submit" class="btn-primary full">
+              <span>Envoyer le message</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            </button>
+            <p class="form-notice" id="form-notice"></p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <span class="footer-logo">MA</span>
+          <p>Mathis ARJOL — BTS SIO en alternance 2025–2027</p>
+        </div>
+        <nav class="footer-nav">
+          <a href="#about">Profil</a>
+          <a href="#experiences">Expériences</a>
+          <a href="#skills">Compétences</a>
+          <a href="#formation">Formation</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2025 Mathis ARJOL</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
